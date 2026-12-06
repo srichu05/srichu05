@@ -12,7 +12,7 @@ alt="Typing SVG" />
 ![Profile Views](https://komarev.com/ghpvc/?username=srichu05&label=Profile%20Views&color=00AEEF&style=flat-square)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/r-sri-charan-rao)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:rsricharanrao@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00AEEF?style=flat-square&logo=vercel&logoColor=white)](https://YOUR_PORTFOLIO_URL)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-00AEEF?style=flat-square&logo=vercel&logoColor=white)](https://sri-portfolio-psi-ten.vercel.app/)
 
 </div>
 

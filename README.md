@@ -163,6 +163,5 @@ I'm always happy to talk about AI/ML, share ideas, or collaborate on projects.
 
 <div align="center">
 
-⭐ *If you like something here, a star on the repo means a lot!* ⭐
 
 </div>

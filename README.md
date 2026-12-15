@@ -25,7 +25,7 @@ I'm an **Artificial Intelligence & Machine Learning engineering student** who li
 - 🔭 **Currently exploring:** Generative AI, RAG, multi-agent systems, quantum computing
 - 🛠️ **Currently building:** LLM-powered apps with FastAPI, React and vector search
 - 🌱 **Currently learning:** production-grade AI engineering (evaluation, deployment, reliability)
-- 🤝 **Open to:** collaborations, internships and hackathons in AI/ML
+- 🤝 **Open to:** collaborations, internships, hackathons and Full Time Jobs in AI/ML
 - 💬 **Ask me about:** RAG pipelines, agentic workflows, NLP, computer vision
 
 ---
